@@ -8,8 +8,7 @@ return require('packer').startup(function(use)
     use 'wbthomason/packer.nvim'
 
     use {
-        'nvim-telescope/telescope.nvim', tag = '0.1.4',
-        -- or                            , branch = '0.1.x',
+        'nvim-telescope/telescope.nvim', 
         requires = { { 'nvim-lua/plenary.nvim' } }
     }
 
@@ -107,6 +106,5 @@ return require('packer').startup(function(use)
     })
     use("lukas-reineke/indent-blankline.nvim")
     use('neovim/nvim-lspconfig')
-    use('jose-elias-alvarez/null-ls.nvim')
     use('MunifTanjim/prettier.nvim')
 end)
